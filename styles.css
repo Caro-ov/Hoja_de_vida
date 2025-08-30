@@ -1,0 +1,383 @@
+
+
+/* Reiniciar estilos básicos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  min-height: 100vh;
+}
+
+/* Layout Principal */
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar Izquierdo */
+.sidebar {
+  width: 350px;
+  background: #9D613A;
+  padding: 40px 25px;
+  color: white;
+  border-radius: 15rem 15rem 0 0; 
+}
+
+/* Sección del Perfil */
+.profile-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-image {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.profile-image img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 8px solid white;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+.profile-name {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.profile-title {
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  margin-bottom: 0;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.sidebar-section {
+  margin-bottom: 30px;
+}
+
+.sidebar-section h3 {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  text-align: center;
+  background-color: #FCF5EA;
+}
+
+.sidebar-section p {
+  color: white;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+/* Contacto */
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  color: white;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  
+}
+
+.contact-item i {
+  width: 25px;
+  color: white;
+  margin-right: 15px;
+  font-size: 1.1rem;
+  text-align: center;
+
+}
+
+.contact-item a{
+  text-decoration: none;
+   color: white;
+}
+
+/* Habilidades */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-item {
+  background: #b8860b;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Idiomas */
+.language-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #bdc3c7;
+  font-size: 0.9rem;
+}
+
+.language-item span:last-child {
+  color: white;
+  font-weight: 500;
+}
+
+/* Contenido Principal */
+.content {
+  flex: 1;
+  padding: 40px 35px;
+  background: #f8f9fa;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  color: #2c3e50;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding: 12px 20px;
+  background: #FCF5EA;
+  border-radius: 0;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.section-title::after {
+  display: none;
+}
+
+/* Experiencia */
+.experience-item {
+  background: white;
+  padding: 20px 25px;
+  margin-bottom: 15px;
+  border-radius: 0;
+  border-left: none;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.experience-header {
+  margin-bottom: 5px;
+}
+
+.experience-header h4 {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.date {
+  color: #2c3e50;
+  font-weight: 500;
+  font-size: 0.9rem;
+  float: right;
+}
+
+.company {
+  color: #7f8c8d;
+  font-style: italic;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+
+/* Educación */
+.education-item {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 0;
+  border-left: none;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.education-item h4 {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.institution {
+  color: #7f8c8d;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.education-item .date {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  float: none;
+}
+
+/* Proyectos */
+.project-item {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border-left: 4px solid #b8860b;
+}
+
+.project-item h4 {
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.project-item p {
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.tech-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tech-tags span {
+  background: #b8860b;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Descripción de experiencia */
+.description {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 0;
+  text-align: justify;
+}
+
+/* Herramientas con barras de progreso */
+.tools-section {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 0;
+}
+
+.tool-item {
+  margin-bottom: 20px;
+}
+
+.tool-name {
+  display: block;
+  color: #2c3e50;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #ecf0f1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #9D613A;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+/* Idiomas */
+.languages-section {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 0;
+}
+
+.language-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.language-row:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.lang-name {
+  color: #2c3e50;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.lang-level {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+/* Responsive - Móviles */
+@media (max-width: 768px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .main-name {
+    font-size: 2rem;
+  }
+
+  .experience-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .content {
+    padding: 25px 20px;
+  }
+}
